@@ -22,7 +22,7 @@ import { createWatchResource } from './resources/watch.js';
  * High-level Jikan v4 client with grouped resources.
  *
  * @example
- * import { Jikan } from 'jikan-node';
+ * import { Jikan } from 'jikan-nodev4';
  * const jikan = new Jikan();
  * const { data } = await jikan.anime.searchByTitle('Frieren');
  */

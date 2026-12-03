@@ -1,14 +1,14 @@
-# jikan-node
+# jikan-nodev4
 
 > Modern, zero-dependency Node.js wrapper for the [Jikan v4 API](https://docs.api.jikan.moe) - the unofficial, free MyAnimeList REST API.
 
-[![npm version](https://img.shields.io/npm/v/jikan-node.svg)](https://www.npmjs.com/package/jikan-node)
+[![npm version](https://img.shields.io/npm/v/jikan-nodev4.svg)](https://www.npmjs.com/package/jikan-nodev4)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org)
 
 ## Why this wrapper?
 
-Most existing Jikan wrappers are outdated, unmaintained, or stuck on Jikan v3. **jikan-node** targets the **current Jikan v4 API** and is built around modern Node.js primitives:
+Most existing Jikan wrappers are outdated, unmaintained, or stuck on Jikan v3. **jikan-nodev4** targets the **current Jikan v4 API** and is built around modern Node.js primitives:
 
 - **Zero dependencies** - uses the built-in `fetch` (Node.js 18+).
 - **Built-in rate limiting** - respects Jikan's `3 req/s` and `60 req/min` limits by default.
@@ -33,7 +33,7 @@ Requires **Node.js 18+** (for the global `fetch`).
 ## Quick start
 
 ```js
-import { Jikan } from 'jikan-node';
+import { Jikan } from 'jikan-nodev4';
 
 const jikan = new Jikan();
 
@@ -44,13 +44,13 @@ console.log(data[0].title);
 CommonJS is also supported via dynamic import:
 
 ```js
-const { Jikan } = await import('jikan-node');
+const { Jikan } = await import('jikan-nodev4');
 ```
 
 ## Client options
 
 ```js
-import { Jikan } from 'jikan-node';
+import { Jikan } from 'jikan-nodev4';
 
 const jikan = new Jikan({
   baseUrl: 'https://api.jikan.moe/v4', // override the API base URL
@@ -235,7 +235,7 @@ const data = await jikan.get('/anime/1/full', { sfw: true });
 ### Search with pagination
 
 ```js
-import { Jikan } from 'jikan-node';
+import { Jikan } from 'jikan-nodev4';
 
 const jikan = new Jikan();
 
@@ -294,7 +294,7 @@ import {
   JikanApiError,
   JikanNetworkError,
   JikanRateLimitError,
-} from 'jikan-node';
+} from 'jikan-nodev4';
 
 const jikan = new Jikan();
 
@@ -332,7 +332,7 @@ Jikan enforces **3 requests/second** and **60 requests/minute**. This client que
 Types are bundled and resolved automatically:
 
 ```ts
-import { Jikan, JikanResponse } from 'jikan-node';
+import { Jikan, JikanResponse } from 'jikan-nodev4';
 
 const jikan = new Jikan();
 const res: JikanResponse = await jikan.anime.getById(1);
@@ -341,7 +341,7 @@ const res: JikanResponse = await jikan.anime.getById(1);
 ## Project structure
 
 ```
-jikan-node/
+jikan-nodev4/
 +-- src/
 |   +-- index.js          # Jikan class + exports
 |   +-- client.js         # HTTP client (fetch, retries, timeouts)

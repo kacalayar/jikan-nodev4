@@ -1,9 +1,9 @@
 /**
- * Error classes for jikan-node.
+ * Error classes for jikan-nodev4.
  */
 
 /**
- * Base error for all jikan-node errors.
+ * Base error for all jikan-nodev4 errors.
  */
 export class JikanError extends Error {
   /**
